@@ -1,0 +1,40 @@
+/* Body styling */
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    min-height: 100vh;
+}
+
+/* Heading styling */
+.heading {
+    font-family: 'Lobster Two', cursive;
+    color: #0d6efd;
+}
+
+/* Main converter card */
+.converter-card {
+    max-width: 680px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Swap currencies button */
+.swap-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Converted amount display */
+.finalValue {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #198754;
+}
